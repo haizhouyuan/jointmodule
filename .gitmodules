@@ -1,0 +1,4 @@
+[submodule "Product_Information"]
+	path = Product_Information
+	url = https://github.com/haizhouyuan/Product_Information.git
+	branch = main
